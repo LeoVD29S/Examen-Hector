@@ -1,0 +1,9 @@
+{
+  "FunctionName": "sig-hospital-api",
+  "AuthType": "NONE",
+  "Cors": {
+    "AllowOrigins": ["*"],
+    "AllowMethods": ["GET", "PUT", "OPTIONS"],
+    "AllowHeaders": ["content-type"]
+  }
+}
